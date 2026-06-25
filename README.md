@@ -14,7 +14,7 @@ Aplikasi ini dibuat untuk memenuhi tugas autentikasi dan otorisasi. Project meng
 
 1. Buat database dari file `database.sql` melalui phpMyAdmin atau MySQL client.
 2. Pastikan koneksi database di `config/koneksi.php` sesuai dengan server lokal.
-3. Buka aplikasi melalui Laragon, misalnya `http://localhost/project-rbac`.
+3. Buka aplikasi melalui Laragon, misalnya `http://localhost/tugas-login`.
 
 ## Akun Demo
 
