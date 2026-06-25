@@ -1,4 +1,4 @@
-# Project RBAC Sederhana
+# Project login 
 
 Aplikasi ini dibuat untuk memenuhi tugas autentikasi dan otorisasi. Project menggunakan PHP native, MySQL, session login, role, dan permission.
 
